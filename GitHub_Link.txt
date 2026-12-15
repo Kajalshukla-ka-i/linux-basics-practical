@@ -1,12 +1,1 @@
-GitHub Repository Link
-======================
-
-STATUS: PENDING - the repository has not yet been created or published.
-
-Suggested public repository name: linux-basics-practical
-
-After creating the repository and pushing this project, replace this file's
-contents with the actual repository URL, for example:
-https://github.com/<your-github-username>/linux-basics-practical
-
-Do not submit this placeholder as the final GitHub repository link.
+https://github.com/Kajalshukla-ka-i/linux-basics-practical
